@@ -1,0 +1,1 @@
+You can chat about the .tilde TLD in the Newnet IRC network irc.newnet.net +6697 in the #.tilde channel
