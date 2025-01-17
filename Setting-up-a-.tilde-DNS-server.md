@@ -5,7 +5,7 @@ Execute the following:
 ```
 sudo apt update
 sudo apt -y upgrade
-sudo apt -y install bind9 git dnsutils cron
+sudo apt -y install bind9 git dnsutils cron bind9utils
 cd /var
 sudo git clone https://github.com/tildenic/.tilde.git
 sudo mv .tilde tilde
